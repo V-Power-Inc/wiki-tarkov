@@ -38,7 +38,7 @@
         "codeception/module-filesystem": "^3.0",
         "symfony/browser-kit": "^6.0 || ^7.0",
         "phpstan/phpstan": "^2.3",
-        "mspirkov/yii2-phpstan": "^0.17"
+        "mspirkov/yii2-phpstan": "^0.21"
     },
     "config": {
         "process-timeout": 1800,
