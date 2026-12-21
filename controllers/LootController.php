@@ -146,7 +146,7 @@ final class LootController extends AdvancedController
      * @param string|null $q - поисковый запрос
      * @return string
      * @throws LootControllerHttpException
-     * @throws yii\db\Exception
+     * @throws \yii\db\Exception
      */
     public function actionLootjson(?string $q = null): string
     {
